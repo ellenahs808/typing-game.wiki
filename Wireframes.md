@@ -1,1 +1,0 @@
-This game will consist of a single screen with game board and links to the Github and my LinkedIn. Game controls will include Start and Reset buttons.
